@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+
+# Node
+node_modules/
+dist_launcher/
+app.asar
+
+# Large binary artifacts (uploaded as release assets instead)
+*.jar
+*.dat
+*.exe
+*.deb
+*.zip
+
+# IDE
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
