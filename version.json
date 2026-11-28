@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "name": "Zenox Client v1.1.1",
-  "changelog": "Test update v1.1.1 - Auto-updater test release.",
+  "version": "1.1.0",
+  "name": "Zenox Client v1.1.0",
+  "changelog": "Added HurtCam intensity slider, fixed Scoreboard edge snapping, and added Launcher Auto-Updater.",
   "releaseDate": "2026-11-28",
   "repository": "https://github.com/CLIENTBASECORE/Zenox-Client.git",
   "files": {
